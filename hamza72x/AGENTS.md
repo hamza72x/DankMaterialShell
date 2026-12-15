@@ -24,7 +24,7 @@ The target machine at `hamza@192.168.0.185` is a barebone Fedora 44 (no GUI, no 
 
 ```sh
 rsync -avz --delete --exclude='.git' --exclude='core/bin' --exclude='core/vendor' \
-  /home/hamza/personal/DankMaterialShell/ hamza@192.168.0.185:~/DankMaterialShell/
+  ./ hamza@192.168.0.185:~/DankMaterialShell/   # run from this repo's root
 ```
 
 ### Run Installer on Target
