@@ -18,9 +18,9 @@ This fork mitigates that risk by:
 ```sh
 TARGET_NODE=hamza@192.168.0.107
 
-# Sync repo to target (run from dev machine)
+# Sync repo to target (run from the repo root on the dev machine)
 rsync -avz --delete --exclude='.git' --exclude='core/bin' --exclude='core/vendor' \
-  /home/hamza/personal/DankMaterialShell/ $TARGET_NODE:~/DankMaterialShell/
+  ./ $TARGET_NODE:~/DankMaterialShell/
 
 # Run installer on target
 ssh -t $TARGET_NODE 'bash ~/DankMaterialShell/hamza72x/install.sh'
